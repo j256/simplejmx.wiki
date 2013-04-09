@@ -18,13 +18,4 @@ This package provides some simple classes to help with the publishing of objects
 <li> <a href="https://github.com/j256/simplejmx/blob/master/src/test/java/com/j256/simplejmx/server/ExampleTestProgram.java"
 >Little working example program</a> </li>
 </ul>
-
-<li> Support: 
-<ul>
-<li> <a href="https://github.com/j256/simplejmx/issues" >Github issues</a> </li>
-</ul>
-
-<li> Source control (Github): &nbsp;&nbsp;
-<a href="https://github.com/j256/simplejmx" >browse code</a>
-</li>
 </ul>
