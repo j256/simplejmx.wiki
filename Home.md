@@ -1,6 +1,4 @@
-This package provides some simple classes to help with the publishing of objects using JMX.
-
-For more information, visit the [SimpleJMX home page](http://256.com/sources/simplejmx/):
+This package provides some simple classes to help with the publishing of objects using JMX.  For more information, visit the [SimpleJMX home page](http://256.com/sources/simplejmx/):
 
 <ul>
 <li> Download files: &nbsp;&nbsp;
