@@ -2,7 +2,7 @@ This package provides some simple classes to help with the publishing of objects
 
 <ul>
 <li> Download files: &nbsp;&nbsp;
-<a href="http://256.com/sources/simplejmx/releases/" >local repository</a> &nbsp;&nbsp;
+<a href="http://256.com/sources/simplejmx/releases/" >main repository</a> &nbsp;&nbsp;
 <a href="http://repo1.maven.org/maven2/com/j256/simplejmx/simplejmx/" >central maven repository</a> &nbsp;&nbsp;
 <a href="https://github.com/j256/simplejmx" >github</a>
 </li>
